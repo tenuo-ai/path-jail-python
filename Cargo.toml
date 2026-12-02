@@ -1,7 +1,8 @@
 [package]
 name = "path_jail_py"
-version = "0.4.0"
+version = "0.4.1"
 edition = "2021"
+rust-version = "1.85"
 license = "MIT OR Apache-2.0"
 description = "Python bindings for path_jail - secure filesystem sandbox"
 repository = "https://github.com/tenuo-ai/path-jail-python"
@@ -11,8 +12,8 @@ name = "path_jail"
 crate-type = ["cdylib"]
 
 [dependencies]
-path_jail = { version = "0.6", features = ["guard"] }
-pyo3 = { version = "0.30", features = ["extension-module", "abi3-py39"] }
+path_jail = { version = "0.6.0", features = ["guard"] }
+pyo3 = { version = "0.30.1", features = ["extension-module", "abi3-py39"] }
 
 [package.metadata]
 authors = ["Niki A. <dev@tenuo.ai>"]
