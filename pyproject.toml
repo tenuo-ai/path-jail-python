@@ -1,10 +1,10 @@
 [build-system]
-requires = ["maturin>=1.0,<2.0"]
+requires = ["maturin>=1.16,<2.0"]
 build-backend = "maturin"
 
 [project]
 name = "path-jail"
-version = "0.4.0"
+version = "0.4.1"
 description = "Secure filesystem sandbox. Restricts paths to a root directory, preventing traversal attacks."
 readme = "README.md"
 license = { text = "MIT OR Apache-2.0" }
@@ -22,6 +22,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Rust",
     "Topic :: Security",
     "Typing :: Typed",
